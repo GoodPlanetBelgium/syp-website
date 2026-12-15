@@ -7434,7 +7434,7 @@ content:
             pattern:
               regex: ^(?![\s\S]*\[TODO)[^<>]*$
               message: No "[TODO" and no < or > please.
-  - name: join
+  - name: join-details
     label: Join details
     description: The next recruitment round, the sign-up form and the contact address.
     type: file

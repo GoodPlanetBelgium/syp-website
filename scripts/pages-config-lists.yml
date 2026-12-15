@@ -286,7 +286,7 @@ content:
   # launch that is "pincode": "". The site reads a missing pincode as empty, so the
   # PIN gate stays off.
   # nextRound is new: it only shows on the site once the code change in the plan is made.
-  - name: join
+  - name: join-details
     label: Join details
     description: The next recruitment round, the sign-up form and the contact address.
     type: file
