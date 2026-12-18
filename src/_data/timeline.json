@@ -56,9 +56,9 @@
     "title": "The Bay of the Somme and Istanbul",
     "title_fr": "La baie de Somme et Istanbul",
     "title_nl": "De Baai van de Somme en Istanbul",
-    "text": "We walked across the Bay of the Somme, where silting threatens the ecosystem, and visited the Parc du Marquenterre. Five members went to the World Water Forum in Istanbul, with seven recommendations agreed in the Belgian Senate.",
-    "text_fr": "Nous avons traversé à pied la baie de Somme, où l'ensablement menace l'écosystème, et visité le Parc du Marquenterre. Cinq membres sont allés au Forum mondial de l'eau à Istanbul, avec sept recommandations approuvées au Sénat de Belgique.",
-    "text_nl": "We wandelden door de Baai van de Somme, waar verzanding het ecosysteem bedreigt, en bezochten het Parc du Marquenterre. Vijf leden trokken naar het Wereldwaterforum in Istanbul, met zeven aanbevelingen die in de Belgische Senaat waren goedgekeurd.",
+    "text": "We walked across the Bay of the Somme, where silting threatens the ecosystem, and visited the Parc du Marquenterre. Five of our young people went to the World Water Forum in Istanbul, with seven recommendations agreed in the Belgian Senate.",
+    "text_fr": "Nous avons traversé à pied la baie de Somme, où l'ensablement menace l'écosystème, et visité le Parc du Marquenterre. Cinq de nos jeunes sont allés au Forum mondial de l'eau à Istanbul, avec sept recommandations approuvées au Sénat de Belgique.",
+    "text_nl": "We wandelden door de Baai van de Somme, waar verzanding het ecosysteem bedreigt, en bezochten het Parc du Marquenterre. Vijf van onze jongeren trokken naar het Wereldwaterforum in Istanbul, met zeven aanbevelingen die in de Belgische Senaat waren goedgekeurd.",
     "weight": "minor",
     "_source": "Brochure '10 jaar', 2017, p. 22 (Tine, file 85)"
   },
@@ -174,14 +174,14 @@
     "title": "Young Water Solutions",
     "title_fr": "Young Water Solutions",
     "title_nl": "Young Water Solutions",
-    "text": "Members of the Scheldt Youth Parliament and the World Youth Parliament for Water set up a fund for water projects of young people around the world. It still exists.",
-    "text_fr": "Des membres du Parlement des Jeunes de l'Escaut et du Parlement mondial de la Jeunesse pour l'Eau ont créé un fonds pour les projets autour de l'eau de jeunes du monde entier. Il existe toujours.",
-    "text_nl": "Leden van het Schelde Jongerenparlement en het World Youth Parliament for Water richtten een fonds op voor waterprojecten van jongeren wereldwijd. Het bestaat nog altijd.",
+    "text": "Young people from the Scheldt Youth Parliament and the World Youth Parliament for Water set up a fund for water projects of young people around the world. It still exists.",
+    "text_fr": "Des jeunes du Parlement des Jeunes de l'Escaut et du Parlement mondial de la Jeunesse pour l'Eau ont créé un fonds pour les projets autour de l'eau de jeunes du monde entier. Il existe toujours.",
+    "text_nl": "Jongeren van het Schelde Jongerenparlement en het World Youth Parliament for Water richtten een fonds op voor waterprojecten van jongeren wereldwijd. Het bestaat nog altijd.",
     "weight": "minor",
     "url": "/projects/",
-    "linkLabel": "Projects members started",
-    "linkLabel_fr": "Les projets lancés par nos membres",
-    "linkLabel_nl": "Projecten die leden startten"
+    "linkLabel": "Projects our young people started",
+    "linkLabel_fr": "Les projets lancés par nos jeunes",
+    "linkLabel_nl": "Projecten die onze jongeren startten"
   },
   {
     "id": "2015-senate-plenary",
@@ -215,9 +215,9 @@
     "title": "The COP22 climate summit, Marrakesh (Morocco)",
     "title_fr": "Le sommet climat COP22, Marrakech (Maroc)",
     "title_nl": "De klimaattop COP22, Marrakech (Marokko)",
-    "text": "Three members brought recommendations to the summit. There, the youth assembly of the Sebou was officially founded, and we signed an agreement with it. The Agence de l'Eau signed one with the Sebou's water agency.",
-    "text_fr": "Trois membres ont porté des recommandations au sommet. Sur place, l'assemblée des jeunes du Sebou a été officiellement fondée, et nous avons signé un accord avec elle. L'Agence de l'Eau en a signé un avec l'agence de l'eau du Sebou.",
-    "text_nl": "Drie leden brachten aanbevelingen naar de top. Daar werd de jongerenvergadering van de Sebou officieel opgericht, en we ondertekenden er een akkoord mee. Het Agence de l'Eau ondertekende er een met het wateragentschap van de Sebou.",
+    "text": "Three of our young people brought recommendations to the summit. There, the youth assembly of the Sebou was officially founded, and we signed an agreement with it. The Agence de l'Eau signed one with the Sebou's water agency.",
+    "text_fr": "Trois de nos jeunes ont porté des recommandations au sommet. Sur place, l'assemblée des jeunes du Sebou a été officiellement fondée, et nous avons signé un accord avec elle. L'Agence de l'Eau en a signé un avec l'agence de l'eau du Sebou.",
+    "text_nl": "Drie van onze jongeren brachten aanbevelingen naar de top. Daar werd de jongerenvergadering van de Sebou officieel opgericht, en we ondertekenden er een akkoord mee. Het Agence de l'Eau ondertekende er een met het wateragentschap van de Sebou.",
     "weight": "minor",
     "_source": "Brochure '10 jaar', 2017, p. 33 (Tine, file 85)"
   },
@@ -270,9 +270,9 @@
     "title": "European Youth Parliament for Water, Nizhny Novgorod (Russia)",
     "title_fr": "Parlement européen de la Jeunesse pour l'Eau, Nijni Novgorod (Russie)",
     "title_nl": "Europese Jeugdparlement voor Water, Nizjni Novgorod (Rusland)",
-    "text": "Six of our members took part, and one was elected vice-president.",
-    "text_fr": "Six de nos membres y ont participé, et l'un d'eux a été élu vice-président.",
-    "text_nl": "Zes van onze leden namen deel, en een van hen werd verkozen tot ondervoorzitter.",
+    "text": "Six of our young people took part, and one was elected vice-president.",
+    "text_fr": "Six de nos jeunes y ont participé, et l'un d'eux a été élu vice-président.",
+    "text_nl": "Zes van onze jongeren namen deel, en een van hen werd verkozen tot ondervoorzitter.",
     "weight": "minor"
   },
   {
@@ -284,9 +284,9 @@
     "title": "Our own logo",
     "title_fr": "Notre propre logo",
     "title_nl": "Ons eigen logo",
-    "text": "In an online vote, the members chose the drop that is still our logo.",
-    "text_fr": "Lors d'un vote en ligne, les membres ont choisi la goutte qui est toujours notre logo.",
-    "text_nl": "In een online stemming kozen de leden de druppel die nog altijd ons logo is.",
+    "text": "In an online vote, our young people chose the drop that is still our logo.",
+    "text_fr": "Lors d'un vote en ligne, nos jeunes ont choisi la goutte qui est toujours notre logo.",
+    "text_nl": "In een online stemming kozen onze jongeren de druppel die nog altijd ons logo is.",
     "weight": "minor"
   },
   {
@@ -320,9 +320,9 @@
     "title": "Ghent and Zagreb, with the Sava Youth Parliament",
     "title_fr": "Gand et Zagreb, avec le Parlement des Jeunes de la Save",
     "title_nl": "Gent en Zagreb, met het Sava-jongerenparlement",
-    "text": "Two exchanges: first in Ghent, then in Zagreb (Croatia). Emma, one of our members, made a podcast about each.",
-    "text_fr": "Deux échanges : d'abord à Gand, puis à Zagreb (Croatie). Emma, membre du groupe, a réalisé un podcast sur chacun.",
-    "text_nl": "Twee uitwisselingen: eerst in Gent, daarna in Zagreb (Kroatië). Emma, een van onze leden, maakte er telkens een podcast over.",
+    "text": "Two exchanges: first in Ghent, then in Zagreb (Croatia). Emma, one of our young people, made a podcast about each.",
+    "text_fr": "Deux échanges : d'abord à Gand, puis à Zagreb (Croatie). Emma, du Parlement des Jeunes, a réalisé un podcast sur chacun.",
+    "text_nl": "Twee uitwisselingen: eerst in Gent, daarna in Zagreb (Kroatië). Emma, een van onze jongeren, maakte er telkens een podcast over.",
     "weight": "minor"
   },
   {
@@ -334,9 +334,9 @@
     "title": "Conference on the rights of the Scheldt, Middelburg",
     "title_fr": "Conférence sur les droits de l'Escaut, Middelbourg",
     "title_nl": "Conferentie over de rechten van de Schelde, Middelburg",
-    "text": "Seven members attended a conference at HZ University of Applied Sciences on 28 September.",
-    "text_fr": "Sept membres ont assisté à une conférence à la HZ University of Applied Sciences, le 28 septembre.",
-    "text_nl": "Zeven leden woonden op 28 september een conferentie bij aan HZ University of Applied Sciences.",
+    "text": "Seven of our young people attended a conference at HZ University of Applied Sciences on 28 September.",
+    "text_fr": "Sept de nos jeunes ont assisté à une conférence à la HZ University of Applied Sciences, le 28 septembre.",
+    "text_nl": "Zeven van onze jongeren woonden op 28 september een conferentie bij aan HZ University of Applied Sciences.",
     "weight": "minor"
   },
   {
@@ -348,9 +348,9 @@
     "title": "Twenty years of the Parlement des Jeunes pour l'Eau, Lille",
     "title_fr": "Vingt ans du Parlement des Jeunes pour l'Eau, Lille",
     "title_nl": "Twintig jaar Parlement des Jeunes pour l'Eau, Rijsel",
-    "text": "The Agence de l'Eau Artois-Picardie celebrated its own youth water parliament at centre Gaïa on 11 October. Two of our members presented their projects.",
-    "text_fr": "L'Agence de l'Eau Artois-Picardie a fêté son propre parlement des jeunes pour l'eau au centre Gaïa, le 11 octobre. Deux de nos membres y ont présenté leurs projets.",
-    "text_nl": "Het Agence de l'Eau Artois-Picardie vierde op 11 oktober in het centre Gaïa zijn eigen jongerenparlement voor water. Twee van onze leden stelden er hun projecten voor.",
+    "text": "The Agence de l'Eau Artois-Picardie celebrated its own youth water parliament at centre Gaïa on 11 October. Two of our young people presented their projects.",
+    "text_fr": "L'Agence de l'Eau Artois-Picardie a fêté son propre parlement des jeunes pour l'eau au centre Gaïa, le 11 octobre. Deux de nos jeunes y ont présenté leurs projets.",
+    "text_nl": "Het Agence de l'Eau Artois-Picardie vierde op 11 oktober in het centre Gaïa zijn eigen jongerenparlement voor water. Twee van onze jongeren stelden er hun projecten voor.",
     "weight": "minor"
   },
   {
@@ -362,9 +362,9 @@
     "title": "Exchange at HZ, Middelburg (the Netherlands)",
     "title_fr": "Échange à la HZ, Middelbourg (Pays-Bas)",
     "title_nl": "Uitwisseling aan HZ, Middelburg (Nederland)",
-    "text": "Workshops on the rights of the Scheldt at HZ University of Applied Sciences and a beach clean-up in Vlissingen led by Jan, one of our members, on 25 and 26 January.",
-    "text_fr": "Des ateliers sur les droits de l'Escaut à la HZ University of Applied Sciences et un nettoyage de plage à Flessingue mené par Jan, membre du groupe, les 25 et 26 janvier.",
-    "text_nl": "Workshops over de rechten van de Schelde aan HZ University of Applied Sciences en een strandopruiming in Vlissingen onder leiding van Jan, een van onze leden, op 25 en 26 januari."
+    "text": "Workshops on the rights of the Scheldt at HZ University of Applied Sciences and a beach clean-up in Vlissingen led by Jan, one of our young people, on 25 and 26 January.",
+    "text_fr": "Des ateliers sur les droits de l'Escaut à la HZ University of Applied Sciences et un nettoyage de plage à Flessingue mené par Jan, l'un de nos jeunes, les 25 et 26 janvier.",
+    "text_nl": "Workshops over de rechten van de Schelde aan HZ University of Applied Sciences en een strandopruiming in Vlissingen onder leiding van Jan, een van onze jongeren, op 25 en 26 januari."
   },
   {
     "id": "2024-commission-valenciennes",
@@ -375,9 +375,9 @@
     "title": "Plenary of the International Scheldt Commission, Valenciennes (France)",
     "title_fr": "Plénière de la Commission Internationale de l'Escaut, Valenciennes (France)",
     "title_nl": "Plenaire vergadering van de Internationale Scheldecommissie, Valenciennes (Frankrijk)",
-    "text": "At the commission's 32nd plenary, on 26 June, GoodPlanet and one of our members presented the exchange with the Sava Youth Parliament and the results of a youth survey.",
-    "text_fr": "Lors de la 32e plénière de la commission, le 26 juin, GoodPlanet et l'un de nos membres ont présenté l'échange avec le Parlement des Jeunes de la Save et les résultats d'une enquête auprès des jeunes.",
-    "text_nl": "Op de 32e plenaire vergadering van de commissie, op 26 juni, stelden GoodPlanet en een van onze leden de uitwisseling met het Sava-jongerenparlement voor, samen met de resultaten van een jongerenbevraging.",
+    "text": "At the commission's 32nd plenary, on 26 June, GoodPlanet and one of our young people presented the exchange with the Sava Youth Parliament and the results of a youth survey.",
+    "text_fr": "Lors de la 32e plénière de la commission, le 26 juin, GoodPlanet et l'un de nos jeunes ont présenté l'échange avec le Parlement des Jeunes de la Save et les résultats d'une enquête auprès des jeunes.",
+    "text_nl": "Op de 32e plenaire vergadering van de commissie, op 26 juni, stelden GoodPlanet en een van onze jongeren de uitwisseling met het Sava-jongerenparlement voor, samen met de resultaten van een jongerenbevraging.",
     "weight": "milestone"
   },
   {

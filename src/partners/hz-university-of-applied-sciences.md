@@ -51,8 +51,8 @@ blocks:
     heading: How we met
     heading_fr: Comment nous nous sommes rencontrés
     heading_nl: Hoe we elkaar leerden kennen
-    text: Our paths crossed before that project began. In September 2023, seven of our members attended a conference on the rights of the Scheldt at HZ in Middelburg. In January 2024 we came back for workshops on the same subject, and a beach clean-up in Vlissingen.
-    text_fr: "Nos chemins se sont croisés avant le début de ce projet. En septembre 2023, sept de nos membres ont assisté à une conférence sur les droits de l'Escaut à HZ, à Middelburg. En janvier 2024, nous sommes revenus pour des ateliers sur le même sujet, et pour un nettoyage de plage à Flessingue."
-    text_nl: Onze wegen kruisten elkaar al voor dat project begon. In september 2023 woonden zeven van onze leden een congres bij over de rechten van de Schelde, aan de HZ in Middelburg. In januari 2024 kwamen we terug voor workshops over hetzelfde onderwerp, en een strandopruiming in Vlissingen.
+    text: Our paths crossed before that project began. In September 2023, seven of our young people attended a conference on the rights of the Scheldt at HZ in Middelburg. In January 2024 we came back for workshops on the same subject, and a beach clean-up in Vlissingen.
+    text_fr: "Nos chemins se sont croisés avant le début de ce projet. En septembre 2023, sept de nos jeunes ont assisté à une conférence sur les droits de l'Escaut à HZ, à Middelburg. En janvier 2024, nous sommes revenus pour des ateliers sur le même sujet, et pour un nettoyage de plage à Flessingue."
+    text_nl: Onze wegen kruisten elkaar al voor dat project begon. In september 2023 woonden zeven van onze jongeren een congres bij over de rechten van de Schelde, aan de HZ in Middelburg. In januari 2024 kwamen we terug voor workshops over hetzelfde onderwerp, en een strandopruiming in Vlissingen.
     link: { label: hz.nl, label_fr: hz.nl, label_nl: hz.nl, url: "https://hz.nl" }
 ---

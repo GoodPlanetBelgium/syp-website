@@ -67,7 +67,7 @@ whatPoints:
     lead_nl: Uit drie landen.
     text: >-
       We are 16 to 26 and live in France, Belgium or the Netherlands. Floods,
-      water quality and nature along the Scheldt are problems the three
+      water quality and nature along the Scheldt are issues the three
       countries share.
     text_fr: >-
       Nous avons entre 16 et 26 ans et vivons en France, en Belgique ou aux
@@ -75,8 +75,8 @@ whatPoints:
       l'Escaut sont des problématiques que les trois pays partagent.
     text_nl: >-
       We zijn 16 tot 26 en wonen in Frankrijk, België of Nederland.
-      Overstromingen, waterkwaliteit en natuur langs de Schelde zijn problemen
-      van de drie landen samen.
+      Overstromingen, waterkwaliteit en natuur langs de Schelde zijn thema's
+      die de drie landen delen.
   - icon: footprints
     lead: Out in the field.
     lead_fr: Sur le terrain.
@@ -134,14 +134,14 @@ madeBy:
   title: Small streams, big river
   title_fr: Petits ruisseaux, grand fleuve
   title_nl: Kleine beekjes, grote rivier
-  subtitle: Got an idea? Members have started lots of projects, like these.
+  subtitle: Got an idea? Our young people have started lots of projects, like these.
   subtitle_fr: >-
     Tu as une idée ? Les jeunes de l'Escaut ont déjà lancé plein de projets. En
     voici quelques exemples.
-  subtitle_nl: Zelf een idee? Leden startten al heel wat projecten, zoals deze.
-  link: All member projects
+  subtitle_nl: Zelf een idee? Onze jongeren startten al heel wat projecten, zoals deze.
+  link: All youth projects
   link_fr: Tous les projets des jeunes
-  link_nl: Alle projecten van leden
+  link_nl: Alle projecten van jongeren
 latestTitle: Latest news
 latestTitle_fr: Actualités
 latestTitle_nl: Laatste nieuws

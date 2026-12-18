@@ -2258,18 +2258,23 @@ main > section:nth-of-type(4n+4), .teaser:nth-child(4n+4), .partner:nth-child(4n
 /* A thin layer of water (chosen by Tine): while you point at a button (or tab to it), a soft band with one long, slow wave
    on top appears in its lower part and drifts a little. At rest the button is plain. The band is a light tint of the
    button's own colours, so the text stays as readable as before. Still for people who ask for less motion. */
-.btn { position: relative; overflow: hidden; isolation: isolate; --btn-water: rgba(255, 255, 255, 0.16); }
+.btn, .river-card-cta { position: relative; overflow: hidden; isolation: isolate; --btn-water: rgba(255, 255, 255, 0.16); }
 .btn-secondary, .btn-tint-lime, .btn-tint-orange, .btn-tint-green { --btn-water: rgba(46, 43, 38, 0.10); }
 .on-dark .btn-accent, .bg-deep .btn-accent, .card-dark .btn-accent { --btn-water: rgba(19, 118, 167, 0.12); }
-.btn::after {
+.btn::after, .river-card-cta::after {
   content: ""; position: absolute; z-index: -1; left: -160px; right: -160px; bottom: 0; height: 38%; background: var(--btn-water);
   opacity: 0; transform: translateY(6px); pointer-events: none;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cpath d='M0,8 C12.5,2 37.5,2 50,8 C62.5,14 87.5,14 100,8 V40 H0Z'/%3E%3C/svg%3E") 0 0 / 160px 100% repeat-x; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cpath d='M0,8 C12.5,2 37.5,2 50,8 C62.5,14 87.5,14 100,8 V40 H0Z'/%3E%3C/svg%3E") 0 0 / 160px 100% repeat-x;
   transition: opacity 0.4s, transform 2.4s ease-out;
 }
-.btn:hover::after, .btn:focus-visible::after { opacity: 1; transform: translate(80px, 0); }
+.btn:hover::after, .btn:focus-visible::after,
+.river-card:hover .river-card-cta::after, .river-card:focus-visible .river-card-cta::after { opacity: 1; transform: translate(80px, 0); }
 .btn.is-waiting::after { display: none; }
-@media (prefers-reduced-motion: reduce) { .btn::after { transition: opacity 0.3s; } .btn:hover::after, .btn:focus-visible::after { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .btn::after, .river-card-cta::after { transition: opacity 0.3s; }
+  .btn:hover::after, .btn:focus-visible::after,
+  .river-card:hover .river-card-cta::after, .river-card:focus-visible .river-card-cta::after { transform: none; }
+}
 
 /* One wide group photo between two waves on a Foam band, wider than the text column (About page, src/project.md) */
 .prose .wave-band { width: min(calc(100vw - 2 * var(--gutter)), var(--content)); margin: 40px 0 48px; padding: 24px clamp(16px, 3vw, 40px) 20px; background: var(--foam); border-radius: var(--r-lg); }

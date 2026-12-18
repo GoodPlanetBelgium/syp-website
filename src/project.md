@@ -150,9 +150,9 @@ blocks:
       - heading: A fund for water projects
         heading_fr: "Un fonds pour des projets d'eau"
         heading_nl: Een fonds voor waterprojecten
-        text: Members of the Scheldt Youth Parliament and the World Youth Parliament for Water set up [Young Water Solutions](https://www.youngwatersolutions.org). It funds water and sanitation projects run by young people around the world, from repaired water pumps in Burkina Faso to solar irrigation in Bangladesh.
-        text_fr: "Des membres du Parlement des Jeunes de l'Escaut et du Parlement mondial de la Jeunesse pour l'Eau ont fondé [Young Water Solutions](https://www.youngwatersolutions.org). Ce fonds soutient des projets d'eau et d'assainissement menés par des jeunes dans le monde entier, de pompes à eau réparées au Burkina Faso à l'irrigation solaire au Bangladesh."
-        text_nl: "Leden van het Schelde Jongerenparlement en het World Youth Parliament for Water richtten [Young Water Solutions](https://www.youngwatersolutions.org) op. Het steunt water- en sanitatieprojecten van jongeren over de hele wereld, van herstelde waterpompen in Burkina Faso tot irrigatie op zonne-energie in Bangladesh."
+        text: Young people from the Scheldt Youth Parliament and the World Youth Parliament for Water set up [Young Water Solutions](https://www.youngwatersolutions.org). It funds water and sanitation projects run by young people around the world, from repaired water pumps in Burkina Faso to solar irrigation in Bangladesh.
+        text_fr: "Des jeunes du Parlement des Jeunes de l'Escaut et du Parlement mondial de la Jeunesse pour l'Eau ont fondé [Young Water Solutions](https://www.youngwatersolutions.org). Ce fonds soutient des projets d'eau et d'assainissement menés par des jeunes dans le monde entier, de pompes à eau réparées au Burkina Faso à l'irrigation solaire au Bangladesh."
+        text_nl: "Jongeren van het Schelde Jongerenparlement en het World Youth Parliament for Water richtten [Young Water Solutions](https://www.youngwatersolutions.org) op. Het steunt water- en sanitatieprojecten van jongeren over de hele wereld, van herstelde waterpompen in Burkina Faso tot irrigatie op zonne-energie in Bangladesh."
       - heading: A voice at world level
         heading_fr: Une voix au niveau mondial
         heading_nl: Een stem op wereldniveau
