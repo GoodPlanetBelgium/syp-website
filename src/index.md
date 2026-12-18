@@ -11,7 +11,7 @@ hero:
     it and look for solutions across borders. Then we take them straight to the
     decision-makers.
   lede_fr: >-
-    L'Escaut nous relie, et il est sous pression. Ensemble, on le parcourt, on
+    L'Escaut nous relie, et il est sous pression. Ensemble, on l'explore, on
     l'étudie et on cherche des solutions par-delà les frontières. Puis on les
     relaie directement aux responsables politiques.
   lede_nl: >-
@@ -136,11 +136,11 @@ madeBy:
   title_nl: Kleine beekjes, grote rivier
   subtitle: Got an idea? Members have started lots of projects, like these.
   subtitle_fr: >-
-    Tu as une idée ? Nos membres ont déjà lancé plein de projets. En voici
-    quelques exemples.
+    Tu as une idée ? Les jeunes de l'Escaut ont déjà lancé plein de projets. En
+    voici quelques exemples.
   subtitle_nl: Zelf een idee? Leden startten al heel wat projecten, zoals deze.
   link: All member projects
-  link_fr: Tous les projets des membres
+  link_fr: Tous les projets des jeunes
   link_nl: Alle projecten van leden
 latestTitle: Latest news
 latestTitle_fr: Actualités
