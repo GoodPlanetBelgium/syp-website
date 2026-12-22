@@ -20,6 +20,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/images": "images" });
   eleventyConfig.addPassthroughCopy({ "src/downloads": "downloads" });
   eleventyConfig.addPassthroughCopy({ "src/favicon.ico": "favicon.ico" });
+  // Key for IndexNow, so Bing (and Ecosia) can be told about changed pages
+  eleventyConfig.addPassthroughCopy({ "src/428313d6dfc6f393a98242616719bece.txt": "428313d6dfc6f393a98242616719bece.txt" });
 
   // Page blocks (the browser editor): a page with "blocks" in its front matter is built from them by
   // src/_includes/page-blocks.njk. Texts in blocks are Markdown (bold, links, lists) and go through the same Markdown
