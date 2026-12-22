@@ -8,8 +8,8 @@ lede: >-
   recommendations together. We have done this since 2008.
 lede_fr: >-
   Deux ou trois jours au bord de l'eau. Tu marches, tu pédales ou tu fais du
-  kayak, tu vois ce qui menace le fleuve et tu parles avec celles et ceux qui le
-  gèrent. Ensuite, nous rédigeons ensemble des recommandations. C'est notre
+  kayak, tu vois ce qui menace le fleuve et tu en parles avec celles et ceux qui
+  le gèrent. Ensuite, nous rédigeons ensemble des recommandations. C'est notre
   programme depuis 2008.
 lede_nl: >-
   Twee of drie dagen aan het water. Je wandelt, fietst of kajakt, ziet waar de
