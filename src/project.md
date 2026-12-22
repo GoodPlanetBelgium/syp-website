@@ -294,7 +294,7 @@ blocks:
         link: {}
     type: map-and-text
   - heading: Our successes
-    heading_fr: Nos succès
+    heading_fr: Nos réussites
     heading_nl: Onze successen
     link: {}
     type: text
