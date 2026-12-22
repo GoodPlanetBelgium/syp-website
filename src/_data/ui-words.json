@@ -81,7 +81,7 @@
     "language": "Langue",
     "join": "Participer",
     "nav": { "/exchanges/": "Échanges", "/news/": "Actualités", "/recommendations/": "Recommandations", "/about/": "À propos", "/partners/": "Partenaires" },
-    "footerNav": { "/join/#contact": "Contact", "/timeline/": "Chronologie", "/go-with-the-flow/": "Go with the flow", "/reports/": "Rapports", "/the-scheldt/": "L'Escaut" },
+    "footerNav": { "/join/#contact": "Contact", "/timeline/": "Ligne du temps", "/go-with-the-flow/": "Go with the flow", "/reports/": "Rapports", "/the-scheldt/": "L'Escaut" },
     "projectOf": "Un projet de",
     "siteSections": "Rubriques du site",
     "morePages": "Autres pages",

@@ -51,8 +51,8 @@ blocks:
     heading_nl: Kom voor de rivier, blijf voor de vrienden
     text: >-
       Since 2008 we have met in the Belgian Senate, by the water in Zeeland, on
-      a boat in Antwerp and even in Zagreb. Every group is new, and many of us
-      stay friends long after.
+      a boat in Antwerp and even in Zagreb. Every group is different, and many
+      of us stay friends long after.
     text_fr: >-
       Depuis 2008, nous nous sommes retrouvés au Sénat belge, au bord de l'eau
       en Zélande, sur un bateau à Anvers et même à Zagreb. Chaque groupe est
@@ -60,8 +60,8 @@ blocks:
       aventure.
     text_nl: >-
       Sinds 2008 kwamen we samen in de Belgische Senaat, aan het water in
-      Zeeland, op een boot in Antwerpen en zelfs in Zagreb. Elke groep is nieuw,
-      en velen van ons blijven nog lang daarna vrienden.
+      Zeeland, op een boot in Antwerpen en zelfs in Zagreb. Elke groep is
+      anders, en velen van ons blijven nog lang daarna vrienden.
     link:
       label: The timeline since 2008
       label_fr: Ligne du temps depuis 2008
@@ -204,12 +204,12 @@ blocks:
       in Valenciennes than in Zeeland. That's why we think the best ideas come
       from putting different views together.
     text_fr: >-
-      Le dernier groupe venait de neuf pays et vivait en France, en Belgique et
-      aux Pays-Bas. Des langues, des parcours et des âges différents, de 16 à 26
-      ans, qui travaillent en groupes mixtes, en anglais. Une inondation ne se
-      vit pas de la même façon à Valenciennes qu'en Zélande. C'est pourquoi nous
-      pensons que les meilleures idées naissent quand on confronte les
-      perspectives.
+      Le groupe le plus récent venait de neuf pays et vivait en France, en
+      Belgique et aux Pays-Bas. Des langues, des parcours et des âges
+      différents, de 16 à 26 ans, qui travaillent en groupes mixtes, en anglais.
+      Une inondation ne se vit pas de la même façon à Valenciennes qu'en
+      Zélande. C'est pourquoi nous pensons que les meilleures idées naissent
+      quand on confronte les perspectives.
     text_nl: >-
       De meest recente groep kwam uit negen landen en woonde in Frankrijk,
       België en Nederland. Verschillende talen, achtergronden en leeftijden, van
@@ -246,23 +246,26 @@ blocks:
         text: >-
           The Scheldt rises in France, crosses Belgium and reaches the sea in
           the Netherlands. A decision upstream is felt downstream. So the three
-          countries and their regions work together on it in the International
-          Scheldt Commission. Its water is still not clean enough: too many
-          nutrients and harmful substances from homes, farms and industry.
+          countries and their regions work together in the International Scheldt
+          Commission, on water quality among other things. It is not good enough
+          yet, because too many nutrients and harmful substances from homes,
+          farms and industry end up in the river.
         text_fr: >-
           L'Escaut prend sa source en France, traverse la Belgique et rejoint la
           mer aux Pays-Bas. Une décision prise en amont se ressent en aval.
-          C'est pourquoi les trois pays et leurs régions y travaillent ensemble
-          au sein de la Commission Internationale de l'Escaut. Son eau n'est pas
-          encore assez propre : trop de nutriments et de substances nocives
-          venant des maisons, des fermes et de l'industrie.
+          C'est pourquoi les trois pays et leurs régions travaillent ensemble au
+          sein de la Commission Internationale de l'Escaut, entre autres sur la
+          qualité de l'eau. Celle-ci n'est pas encore suffisante, car trop de
+          nutriments et de substances nocives venant des maisons, des fermes et
+          de l'industrie arrivent dans le fleuve.
         text_nl: >-
           De Schelde ontspringt in Frankrijk, stroomt door België en bereikt de
           zee in Nederland. Een beslissing stroomopwaarts voel je
-          stroomafwaarts. Daarom werken de drie landen en hun gewesten er samen
-          aan in de Internationale Scheldecommissie. Het water is nog niet
-          schoon genoeg: te veel voedingsstoffen en schadelijke stoffen uit
-          huizen, landbouw en industrie.
+          stroomafwaarts. Daarom werken de drie landen en hun gewesten samen in
+          de Internationale Scheldecommissie, onder andere aan de
+          waterkwaliteit. Die is nog niet goed genoeg, want uit huizen, landbouw
+          en industrie komen te veel voedingsstoffen en schadelijke stoffen in
+          het water.
         link:
           label: Meet the Scheldt
           label_fr: Découvrir l'Escaut
@@ -291,9 +294,9 @@ blocks:
           en Mathieu vertegenwoordigde de jongeren tijdens de hele zitting.
         link: {}
     type: map-and-text
-  - heading: Where it led
-    heading_fr: Où cela nous a menés
-    heading_nl: Waar het toe leidde
+  - heading: Our successes
+    heading_fr: Nos succès
+    heading_nl: Onze successen
     link: {}
     type: text
   - cards:
@@ -365,22 +368,24 @@ blocks:
         heading_nl: Hoe het werkt
         goodplanet: false
         text: >-
-          There is no fee, and no tests or grades. Online sessions, brainstorm
-          weekends (we arrange your travel, a bed and your meals), your own
-          research project and shared recommendations.
+          The Scheldt Youth Parliament is free, with no tests or grades. You
+          join online sessions and brainstorm weekends (we arrange your travel,
+          a bed and your meals), do your own research project and write
+          recommendations with your group.
         text_fr: >-
           Le Parlement des Jeunes de l'Escaut, c'est gratuit, sans examen, sans
           notes. Des sessions en ligne, des week-ends de réflexion (nous
           organisons ton voyage, ton hébergement et tes repas), ton propre
           projet de recherche et des recommandations communes.
         text_nl: >-
-          Er is geen inschrijvingsgeld, en er zijn geen toetsen of punten.
-          Online sessies, brainstormweekends (wij regelen je reis, een bed en je
-          maaltijden), je eigen onderzoeksproject en gezamenlijke aanbevelingen.
+          Het Schelde Jongerenparlement is gratis, zonder toetsen of punten. Je
+          volgt online sessies, gaat mee op brainstormweekend (wij regelen je
+          reis, een bed en je maaltijden), doet je eigen onderzoek en schrijft
+          samen met je groep aanbevelingen.
         link:
-          label: Read how it works
-          label_fr: Découvre comment ça marche
-          label_nl: Lees hoe het werkt
+          label: Find out more
+          label_fr: En savoir plus
+          label_nl: Meer weten
           url: /join/#how-it-works
       - heading: Brought to you by
         heading_fr: Proposé par
@@ -390,20 +395,20 @@ blocks:
           [GoodPlanet Belgium](https://www.goodplanet.be) started the Scheldt
           Youth Parliament with the Agence de l'Eau Artois-Picardie and has run
           it ever since. HZ University of Applied Sciences is our scientific
-          partner. Funding comes from the Agence de l'Eau Artois-Picardie and,
-          for 2024 to 2026, from Erasmus+.
+          partner. The Agence de l'Eau Artois-Picardie and Erasmus+ funded our
+          most recent group, from 2024 to 2026.
         text_fr: >-
           [GoodPlanet Belgium](https://www.goodplanet.be) a lancé le Parlement
           des Jeunes de l'Escaut avec l'Agence de l'Eau Artois-Picardie et
           l'organise depuis lors. HZ University of Applied Sciences est notre
-          partenaire scientifique. Le financement vient de l'Agence de l'Eau
-          Artois-Picardie et, de 2024 à 2026, d'Erasmus+.
+          partenaire scientifique. L'Agence de l'Eau Artois-Picardie et Erasmus+
+          ont financé notre groupe le plus récent, de 2024 à 2026.
         text_nl: >-
           [GoodPlanet Belgium](https://www.goodplanet.be) startte het Schelde
           Jongerenparlement samen met het Agence de l'Eau Artois-Picardie en
           organiseert het sindsdien. HZ University of Applied Sciences is onze
-          wetenschappelijke partner. De financiering komt van het Agence de
-          l'Eau Artois-Picardie en, van 2024 tot 2026, van Erasmus+.
+          wetenschappelijke partner. Het Agence de l'Eau Artois-Picardie en
+          Erasmus+ financierden onze meest recente groep, van 2024 tot 2026.
         link:
           label: All partners
           label_fr: Tous les partenaires

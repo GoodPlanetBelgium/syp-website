@@ -6,14 +6,14 @@ headline: Make your voice heard for the Scheldt
 headline_fr: Fais entendre ta voix pour l'Escaut
 headline_nl: Laat je stem horen voor de Schelde
 lede: >-
-  Floods, dry summers, water that isn't clean yet: the river we share needs new
+  Floods, dry summers and poor water quality. The river we share needs new
   ideas. Want a say in what happens next? Then this is for you.
 lede_fr: >-
   Inondations, étés secs, qualité de l'eau non suffisante : le fleuve que nous
   partageons a besoin d'idées nouvelles. Tu veux avoir ton mot à dire sur la
   suite ? Alors cette aventure est pour toi.
 lede_nl: >-
-  Overstromingen, droge zomers, water dat nog niet schoon is: de rivier die we
+  Overstromingen, droge zomers en een slechte waterkwaliteit. De rivier die we
   delen heeft nieuwe ideeën nodig. Wil jij mee beslissen over wat er nu gebeurt?
   Dan is dit iets voor jou.
 photo: /images/photos/brussels-2015-senate-plenary.jpg
@@ -113,9 +113,9 @@ blocks:
         text_nl: >-
           Doe je eigen onderzoek, debatteer in het Engels en stel de ideeën van
           je groep voor. Er zijn geen toetsen of punten, je leert door te doen.
-      - title: Be part of the Scheldt's comeback
-        title_fr: Participe au retour de l'Escaut
-        title_nl: Help mee aan de comeback van de Schelde
+      - title: Help nature return to the Scheldt
+        title_fr: Aide la nature à revenir dans l'Escaut
+        title_nl: Breng meer leven in de Schelde
         icon: fish
         text: >-
           Around 1990, only 14 harbour seals were counted in the whole Dutch
@@ -171,8 +171,9 @@ blocks:
     heading_fr: Qui peut participer ? Toi !
     heading_nl: Wie kan meedoen? Jij!
     text: >-
-      **Anyone aged 16 to 26** who lives in France, Belgium or the Netherlands.
-      Any subject, any degree, or none yet. No experience needed.
+      **Anyone aged 16 to 26** who lives in France, Belgium or the Netherlands
+      can join the Scheldt Youth Parliament. All fields of study are welcome,
+      with or without a degree. You don't need any experience.
 
 
       If you like teamwork or want to practise your English, you'll fit right
@@ -188,7 +189,8 @@ blocks:
       seras comme un poisson dans l'eau.
     text_nl: >-
       **Iedereen van 16 tot 26 jaar** die in Frankrijk, België of Nederland
-      woont. Elke richting, elk diploma, of nog geen. Geen ervaring nodig.
+      woont, kan meedoen aan het Schelde Jongerenparlement. Elke studierichting
+      is welkom, met of zonder diploma. Je hebt geen ervaring nodig.
 
 
       Hou je van teamwerk of wil je je Engels oefenen, dan voel je je hier
@@ -196,38 +198,38 @@ blocks:
     link: {}
     quote:
       text: >-
-        I was 17 when I signed up for a water debate in the Senate. Not because
-        of the topic, but because a girl I liked was going too. Before I knew
-        it, I was in the Belgian delegation to the World Water Forum in
-        Istanbul. I got hooked on water, and in 2012 I was elected chair of the
-        World Youth Parliament for Water. That one debate, that one chance I got
-        through GoodPlanet, completely changed my life.
+        I was 17 when I signed up for a Scheldt Youth Parliament water debate in
+        the Senate. Not because of the topic, but because a girl I liked was
+        going too. Before I knew it, I was in the Belgian delegation to the
+        World Water Forum in Istanbul. I got hooked on water, and in 2012 I was
+        elected chair of the World Youth Parliament for Water. That one debate,
+        that one chance I got through GoodPlanet, completely changed my life.
       text_fr: >-
-        J'avais 17 ans quand je me suis inscrit à un débat sur l'eau au Sénat.
-        Pas pour le sujet, mais parce qu'une fille qui me plaisait y allait. De
-        fil en aiguille, je me suis retrouvé dans délégation belge au Forum
-        mondial de l'eau à Istanbul. L'eau m'a passionné, et en 2012 j'ai été
-        élu président du Parlement mondial de la Jeunesse pour l'Eau. Ce seul
-        débat, cette seule chance que j'ai eue grâce à GoodPlanet et au
-        Parlement des Jeunes de l'Escaut, a complètement changé ma vie.
+        J'avais 17 ans quand je me suis inscrit à un débat sur l'eau du
+        Parlement des Jeunes de l'Escaut, au Sénat. Pas pour le sujet, mais
+        parce qu'une fille qui me plaisait y allait. De fil en aiguille, je me
+        suis retrouvé dans la délégation belge au Forum mondial de l'eau à
+        Istanbul. L'eau m'a passionné, et en 2012 j'ai été élu président du
+        Parlement mondial de la Jeunesse pour l'Eau. Ce seul débat, cette seule
+        chance que j'ai eue grâce à GoodPlanet, a complètement changé ma vie.
       text_nl: >-
-        Ik was 17 toen ik me inschreef voor een waterdebat in de Senaat. Niet om
-        het onderwerp, maar omdat een meisje dat ik leuk vond ook ging. Voor ik
-        het wist, zat ik in de Belgische delegatie op het World Water Forum in
-        Istanbul. Ik raakte verslingerd aan water, en in 2012 werd ik verkozen
-        tot voorzitter van het World Youth Parliament for Water. Dat ene debat,
-        die ene kans die ik via GoodPlanet kreeg, heeft mijn leven helemaal
-        veranderd.
+        Ik was 17 toen ik me inschreef voor een waterdebat van het Schelde
+        Jongerenparlement in de Senaat. Niet om het onderwerp, maar omdat een
+        meisje dat ik leuk vond ook ging. Voor ik het wist, zat ik in de
+        Belgische delegatie op het World Water Forum in Istanbul. Ik raakte
+        verslingerd aan water, en in 2012 werd ik verkozen tot voorzitter van
+        het World Youth Parliament for Water. Dat ene debat, die ene kans die ik
+        via GoodPlanet kreeg, heeft mijn leven helemaal veranderd.
       name: Bart Devos
       name_fr: Bart Devos
       name_nl: Bart Devos
-      meta: Belgium, chair of the World Youth Parliament for Water, 2012 to 2015
+      meta: Participant from Belgium, later chair of the World Youth Parliament for Water (2012 to 2015)
       meta_fr: >-
-        Belgique, président du Parlement mondial de la Jeunesse pour l'Eau, de
-        2012 à 2015
+        Participant belge, puis président du Parlement mondial de la Jeunesse
+        pour l'Eau (de 2012 à 2015)
       meta_nl: >-
-        België, voorzitter van het World Youth Parliament for Water, van 2012
-        tot 2015
+        Deelnemer uit België, later voorzitter van het World Youth Parliament
+        for Water (2012 tot 2015)
       accent: orange
       source: Brochure '10 ans', 2017
       source_fr: Brochure « 10 ans », 2017
@@ -269,15 +271,14 @@ blocks:
         title_nl: Brainstormweekends
         icon: lightbulb
         text: >-
-          Our exchanges: two or three days by the river. Walk, cycle, meet the
-          people who work on it and brainstorm together.
+          Two or three days by the river. Walk, cycle, meet the people who work
+          on it and brainstorm together.
         text_fr: >-
-          Nos échanges : deux ou trois jours au bord du fleuve. Marche, vélo,
-          rencontres avec celles et ceux qui y travaillent, et réflexion
-          ensemble.
+          Deux ou trois jours au bord du fleuve. Marche, vélo, rencontres avec
+          celles et ceux qui y travaillent, et réflexion ensemble.
         text_nl: >-
-          Onze uitwisselingen: twee of drie dagen aan de rivier. Wandelen,
-          fietsen, de mensen ontmoeten die eraan werken en samen brainstormen.
+          Twee of drie dagen aan de rivier. Je wandelt, fietst, ontmoet de
+          mensen die eraan werken en brainstormt met je groep.
       - title: Dig into your theme
         title_fr: Plonge dans ta thématique
         title_nl: Duik in je thema
@@ -313,15 +314,15 @@ blocks:
     title_nl: Klaar om mee te doen?
     text: >-
       When sign-up opens, we'll invite you to an online information session
-      where you can ask anything. Then we'll pick the exchange dates together.
+      where you can ask anything. Then we'll pick the weekend dates together.
     text_fr: >-
       Quand les inscriptions ouvrent, on t'invite à une séance d'information en
       ligne où tu peux poser toutes tes questions. Ensuite, on choisit ensemble
-      les dates des échanges.
+      les dates des week-ends.
     text_nl: >-
       Zodra de inschrijvingen openen, nodigen we je uit voor een online
       infosessie waar je alles kunt vragen. Daarna kiezen we samen de data van
-      de uitwisselingen.
+      de weekends.
     promises:
       - Takes two minutes
       - No fee

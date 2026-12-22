@@ -3,17 +3,18 @@ title: The exchanges
 title_fr: Les échanges
 title_nl: De uitwisselingen
 lede: >-
-  Two or three days by the water: you walk, cycle or kayak, see what the river
-  is up against and ask the people who manage it what can be done. We have done
-  this since 2008.
+  Two or three days by the water. You walk, cycle or kayak, see what the river
+  is up against and talk to the people who manage it. Then we write
+  recommendations together. We have done this since 2008.
 lede_fr: >-
-  Deux ou trois jours au bord de l'eau : tu marches, tu pédales ou tu fais du
-  kayak, tu vois ce qui menace le fleuve et tu demandes à celles et ceux qui le
-  gèrent ce qu'on peut faire. C'est notre programme depuis 2008.
+  Deux ou trois jours au bord de l'eau. Tu marches, tu pédales ou tu fais du
+  kayak, tu vois ce qui menace le fleuve et tu parles avec celles et ceux qui le
+  gèrent. Ensuite, nous rédigeons ensemble des recommandations. C'est notre
+  programme depuis 2008.
 lede_nl: >-
-  Twee of drie dagen aan het water: je wandelt, fietst of kajakt, ziet waar de
-  rivier mee worstelt en vraagt wie haar beheert wat eraan te doen valt. Dat
-  doen we al sinds 2008.
+  Twee of drie dagen aan het water. Je wandelt, fietst of kajakt, ziet waar de
+  rivier mee worstelt en praat met de mensen die haar beheren. Daarna schrijven
+  we samen aanbevelingen. Dat doen we al sinds 2008.
 photo: /images/photos/zeeland-2025-group-arms-wide.jpg
 alt: >-
   A group of young people from several countries laughing together on the grass,

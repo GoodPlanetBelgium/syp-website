@@ -1816,9 +1816,7 @@ main:has(> .exchange-cta:last-child) + .wave { position: relative; z-index: 1; m
 .card-trio > :nth-child(3n+3) { --accent: var(--green); }
 .card-pair > :nth-child(2n+1) { --accent: var(--orange); }
 .card-pair > :nth-child(2n+2) { --accent: var(--green); }
-/* Brought to you by (a reviewer's title): GoodPlanet's logo large under the title, the partners and funders small under the
-   text. Their logos link from the footer and the Partners page, so here they are pictures only. */
-.prose .brought-by-logo { display: block; width: 168px; height: auto; margin: 4px 0 18px; border-radius: 0; }   /* not the rounded corners of photos in a text page: they cut off the G */
+/* Brought to you by (a reviewer's title): the logos of GoodPlanet, the partners and the funders small under the text. Their logos link from the footer and the Partners page, so here they are pictures only. */
 /* On a white panel, like the logos in the footer and the funders on Partners: every logo keeps its own colours, and the
    Agence de l'Eau logo (a picture with a white ground) does not stand out as a white box on the green card */
 .prose .brought-by-partners { list-style: none; margin: 0 0 20px; padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; background: var(--white); border-radius: 12px; }

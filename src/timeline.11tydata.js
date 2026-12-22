@@ -7,7 +7,7 @@ module.exports = inLanguages({
   permalink: "/timeline/",
   // The browser tab says "Timeline since 2008", clearer than the page title alone
   shortTitle: "Timeline since 2008",
-  shortTitle_fr: "Chronologie depuis 2008",
+  shortTitle_fr: "Ligne du temps depuis 2008",
   shortTitle_nl: "Tijdlijn sinds 2008",
   back: { label: "Home", label_fr: "Accueil", label_nl: "Home", url: "/" },
   prose: false,

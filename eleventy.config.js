@@ -430,7 +430,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addShortcode("icon", (name, cls) => icon(name, cls));
 
   // Round social media icon: {% socialIcon "instagram" %} (see lib/social-icons.js; the whole row is blocks/social-icons.njk).
-  const RIVER_WORDS = { en: { today: "Today", readAbout: "Read about ", fullTimeline: "See the full timeline" }, fr: { today: "Aujourd'hui", readAbout: "Découvrir ", fullTimeline: "Voir toute la chronologie" }, nl: { today: "Vandaag", readAbout: "Lees over ", fullTimeline: "Bekijk de hele tijdlijn" } };
+  const RIVER_WORDS = { en: { today: "Today", readAbout: "Read about ", fullTimeline: "See the full timeline" }, fr: { today: "Aujourd'hui", readAbout: "Découvrir ", fullTimeline: "Voir toute la ligne du temps" }, nl: { today: "Vandaag", readAbout: "Lees over ", fullTimeline: "Bekijk de hele tijdlijn" } };
   let riverWords = RIVER_WORDS.en;
   eleventyConfig.addShortcode("socialIcon", (name) => socialIcon(name));
 
@@ -670,6 +670,21 @@ module.exports = function (eleventyConfig) {
     if (!out || !out.endsWith(".html") || !/^\/fr\//.test(String(this.page.url || ""))) return content;
     return content.replace(/(<(script|style|textarea)\b[\s\S]*?<\/\2>)|>([^<]+)</g, (m, skip, tag, text) => skip ? skip
       : ">" + text.replace(/ ([:;?!\u00bb])/g, "\u00a0$1").replace(/\u00ab /g, "\u00ab\u00a0") + "<");
+  });
+
+  // Links to other websites open in a new tab, on every page and also for links typed in the editor (Maxime, December 2026).
+  // Screen readers hear that they do.
+  const NEW_TAB = { en: "opens in a new tab", fr: "s'ouvre dans un nouvel onglet", nl: "opent in een nieuw tabblad" };
+  eleventyConfig.addTransform("externalLinks", function (content) {
+    const out = this.page && this.page.outputPath;
+    if (!out || !out.endsWith(".html")) return content;
+    const lang = (String(this.page.url || "").match(/^\/(fr|nl)\//) || [])[1] || "en";
+    return content.replace(/<a\b([^>]*\bhref="https?:\/\/(?!(?:www\.)?goodplanet-syp\.be)[^>]*)>([\s\S]*?)<\/a>/g, (m, attrs, inner) => {
+      if (/\btarget=/.test(attrs)) return m;
+      const rel = /\brel=/.test(attrs) ? "" : ' rel="noopener"';
+      const note = /aria-hidden="true"/.test(attrs) ? "" : `<span class="visually-hidden"> (${NEW_TAB[lang]})</span>`;
+      return `<a${attrs} target="_blank"${rel}>${inner}${note}</a>`;
+    });
   });
 
   // Make every root-relative link relative, so the site works on any domain, subdomain or folder.
