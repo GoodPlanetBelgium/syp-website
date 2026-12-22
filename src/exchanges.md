@@ -25,9 +25,9 @@ alt_fr: >-
 alt_nl: >-
   Een groep jongeren uit verschillende landen die samen lachen op het gras,
   sommigen met de armen wijd open
-figuresTitle: Our latest group, 2025 and 2026
-figuresTitle_fr: Notre groupe le plus récent, 2025 et 2026
-figuresTitle_nl: Onze meest recente groep, 2025 en 2026
+figuresTitle: Our 2025-2026 group
+figuresTitle_fr: Notre groupe 2025-2026
+figuresTitle_nl: Onze groep 2025-2026
 figures:
   - number: "40"
     label: participants

@@ -198,25 +198,24 @@ blocks:
     heading_fr: Neuf nationalités, une seule équipe
     heading_nl: Negen nationaliteiten, één team
     text: >-
-      The most recent group came from nine countries and lived in France,
-      Belgium and the Netherlands. Different languages, backgrounds and ages,
-      from 16 to 26, working in mixed groups in English. A flood feels different
-      in Valenciennes than in Zeeland. That's why we think the best ideas come
-      from putting different views together.
+      Our 2025-2026 group came from nine countries and lived in France, Belgium
+      and the Netherlands. Different languages, backgrounds and ages, from 16 to
+      26, working in mixed groups in English. A flood feels different in
+      Valenciennes than in Zeeland. That's why we think the best ideas come from
+      putting different views together.
     text_fr: >-
-      Le groupe le plus récent venait de neuf pays et vivait en France, en
+      Notre groupe 2025-2026 venait de neuf pays et vivait en France, en
       Belgique et aux Pays-Bas. Des langues, des parcours et des âges
       différents, de 16 à 26 ans, qui travaillent en groupes mixtes, en anglais.
       Une inondation ne se vit pas de la même façon à Valenciennes qu'en
       Zélande. C'est pourquoi nous pensons que les meilleures idées naissent
       quand on confronte les perspectives.
     text_nl: >-
-      De meest recente groep kwam uit negen landen en woonde in Frankrijk,
-      België en Nederland. Verschillende talen, achtergronden en leeftijden, van
-      16 tot 26, die in gemengde groepen in het Engels samenwerken. Een
-      overstroming beleef je in Valenciennes anders dan in Zeeland. Daarom
-      denken we dat de beste ideeën ontstaan als je verschillende blikken
-      samenlegt.
+      Onze groep 2025-2026 kwam uit negen landen en woonde in Frankrijk, België
+      en Nederland. Verschillende talen, achtergronden en leeftijden, van 16 tot
+      26, die in gemengde groepen in het Engels samenwerken. Een overstroming
+      beleef je in Valenciennes anders dan in Zeeland. Daarom denken we dat de
+      beste ideeën ontstaan als je verschillende blikken samenlegt.
     link: {}
     type: text
   - photo: /images/photos/ghent-2022-roeland-group.jpg
@@ -395,20 +394,20 @@ blocks:
           [GoodPlanet Belgium](https://www.goodplanet.be) started the Scheldt
           Youth Parliament with the Agence de l'Eau Artois-Picardie and has run
           it ever since. HZ University of Applied Sciences is our scientific
-          partner. The Agence de l'Eau Artois-Picardie and Erasmus+ funded our
-          most recent group, from 2024 to 2026.
+          partner. The Agence de l'Eau Artois-Picardie and Erasmus+ funded the
+          project from 2024 to 2026.
         text_fr: >-
           [GoodPlanet Belgium](https://www.goodplanet.be) a lancé le Parlement
           des Jeunes de l'Escaut avec l'Agence de l'Eau Artois-Picardie et
           l'organise depuis lors. HZ University of Applied Sciences est notre
           partenaire scientifique. L'Agence de l'Eau Artois-Picardie et Erasmus+
-          ont financé notre groupe le plus récent, de 2024 à 2026.
+          ont financé le projet de 2024 à 2026.
         text_nl: >-
           [GoodPlanet Belgium](https://www.goodplanet.be) startte het Schelde
           Jongerenparlement samen met het Agence de l'Eau Artois-Picardie en
           organiseert het sindsdien. HZ University of Applied Sciences is onze
           wetenschappelijke partner. Het Agence de l'Eau Artois-Picardie en
-          Erasmus+ financierden onze meest recente groep, van 2024 tot 2026.
+          Erasmus+ financierden het project van 2024 tot 2026.
         link:
           label: All partners
           label_fr: Tous les partenaires
